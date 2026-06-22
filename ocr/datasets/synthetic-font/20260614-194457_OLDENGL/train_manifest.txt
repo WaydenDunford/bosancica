@@ -1,0 +1,9 @@
+﻿C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00001.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00002.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00003.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00004.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00005.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00006.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00007.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194457_OLDENGL\train\train_00008.xml
+

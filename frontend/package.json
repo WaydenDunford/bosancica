@@ -1,0 +1,25 @@
+{
+  "name": "bosancica-ocr-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "watch": "vite build --watch",
+    "preview": "vite preview",
+    "lint": "node -e \"console.log('Ova React aplikacija trenutno nema poseban lint korak.')\""
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.4",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^6.2.3",
+    "motion": "^12.23.24"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.14"
+  }
+}

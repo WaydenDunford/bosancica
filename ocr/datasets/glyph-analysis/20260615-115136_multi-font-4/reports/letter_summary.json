@@ -1,0 +1,414 @@
+{
+  "a": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "a"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.243023,
+      "mean": 0.16825
+    }
+  },
+  "b": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "b"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.2528,
+      "mean": 0.149371
+    }
+  },
+  "c": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "c"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.317024,
+      "mean": 0.20781
+    }
+  },
+  "d": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "d"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.268567,
+      "mean": 0.174171
+    }
+  },
+  "e": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "e"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.169102,
+      "mean": 0.120738
+    }
+  },
+  "f": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "f"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.179098,
+      "mean": 0.109955
+    }
+  },
+  "g": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "g"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.207158,
+      "mean": 0.13272
+    }
+  },
+  "h": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "h"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.181616,
+      "mean": 0.119772
+    }
+  },
+  "i": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "i"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.344811,
+      "mean": 0.195612
+    }
+  },
+  "j": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "j"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.322497,
+      "mean": 0.182207
+    }
+  },
+  "k": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "k"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.235586,
+      "mean": 0.154552
+    }
+  },
+  "l": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "l"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.240598,
+      "mean": 0.125518
+    }
+  },
+  "m": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "m"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.182297,
+      "mean": 0.148596
+    }
+  },
+  "n": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "n"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.295409,
+      "mean": 0.230918
+    }
+  },
+  "o": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "o"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.215291,
+      "mean": 0.152309
+    }
+  },
+  "p": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "p"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.273709,
+      "mean": 0.167706
+    }
+  },
+  "q": {
+    "variant_count": 2,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica"
+    ],
+    "input_characters": [
+      "q"
+    ],
+    "pairwise_distance": {
+      "min": 0.268701,
+      "max": 0.268701,
+      "mean": 0.268701
+    }
+  },
+  "r": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "r"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.265219,
+      "mean": 0.20976
+    }
+  },
+  "s": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "s"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.171413,
+      "mean": 0.129052
+    }
+  },
+  "t": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "t"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.260685,
+      "mean": 0.161364
+    }
+  },
+  "u": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "u"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.369153,
+      "mean": 0.224018
+    }
+  },
+  "v": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "v"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.438936,
+      "mean": 0.298332
+    }
+  },
+  "w": {
+    "variant_count": 2,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica"
+    ],
+    "input_characters": [
+      "w"
+    ],
+    "pairwise_distance": {
+      "min": 0.252987,
+      "max": 0.252987,
+      "mean": 0.252987
+    }
+  },
+  "x": {
+    "variant_count": 2,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica"
+    ],
+    "input_characters": [
+      "x"
+    ],
+    "pairwise_distance": {
+      "min": 0.271983,
+      "max": 0.271983,
+      "mean": 0.271983
+    }
+  },
+  "y": {
+    "variant_count": 2,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica"
+    ],
+    "input_characters": [
+      "y"
+    ],
+    "pairwise_distance": {
+      "min": 0.258936,
+      "max": 0.258936,
+      "mean": 0.258936
+    }
+  },
+  "z": {
+    "variant_count": 4,
+    "fonts": [
+      "BoSanko2",
+      "Bosanska ćirilica - Bosančica",
+      "Bosansko Pismo Regular"
+    ],
+    "input_characters": [
+      "z"
+    ],
+    "pairwise_distance": {
+      "min": 0.0,
+      "max": 0.192345,
+      "mean": 0.122262
+    }
+  }
+}

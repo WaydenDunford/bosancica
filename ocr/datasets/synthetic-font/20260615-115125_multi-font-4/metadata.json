@@ -1,0 +1,175 @@
+{
+  "font_paths": [
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\BoSanko2.ttf",
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.ttf",
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica_1A.ttf",
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.otf"
+  ],
+  "font_count": 4,
+  "font_run_label": "multi-font-4",
+  "gt_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\ground-truth\\text",
+  "corpus_file": null,
+  "corpus_line_count": 1,
+  "train_samples": 8,
+  "eval_samples": 2,
+  "seed": 42,
+  "config": {
+    "font_paths": [
+      "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\BoSanko2.ttf",
+      "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.ttf",
+      "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica_1A.ttf",
+      "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.otf"
+    ],
+    "output_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font",
+    "gt_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\ground-truth\\text",
+    "corpus_file": null,
+    "train_samples": 8,
+    "eval_samples": 2,
+    "min_font_size": 44,
+    "max_font_size": 72,
+    "width": 768,
+    "height": 128,
+    "padding_x": 32,
+    "padding_y": 24,
+    "blur_max": 0.65,
+    "noise_pixels": 180,
+    "seed": 42,
+    "clean": false
+  },
+  "splits": {
+    "train": [
+      {
+        "stem": "train_00001",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00001.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00001.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\BoSanko2.ttf",
+        "font_name": "BoSanko2",
+        "font_size": 72,
+        "left": 89,
+        "top": 24,
+        "blur_radius": 0.1788,
+        "ink": 47
+      },
+      {
+        "stem": "train_00002",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00002.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00002.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.ttf",
+        "font_name": "Bosančica",
+        "font_size": 72,
+        "left": 157,
+        "top": 54,
+        "blur_radius": 0.5523,
+        "ink": 39
+      },
+      {
+        "stem": "train_00003",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00003.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00003.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica_1A.ttf",
+        "font_name": "Bosančica_1A",
+        "font_size": 58,
+        "left": 33,
+        "top": 31,
+        "blur_radius": 0.2201,
+        "ink": 16
+      },
+      {
+        "stem": "train_00004",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00004.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00004.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.otf",
+        "font_name": "Bosančica",
+        "font_size": 72,
+        "left": 315,
+        "top": 26,
+        "blur_radius": 0.5909,
+        "ink": 28
+      },
+      {
+        "stem": "train_00005",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00005.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00005.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\BoSanko2.ttf",
+        "font_name": "BoSanko2",
+        "font_size": 72,
+        "left": 219,
+        "top": 36,
+        "blur_radius": 0.2379,
+        "ink": 25
+      },
+      {
+        "stem": "train_00006",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00006.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00006.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.ttf",
+        "font_name": "Bosančica",
+        "font_size": 72,
+        "left": 212,
+        "top": 34,
+        "blur_radius": 0.4682,
+        "ink": 8
+      },
+      {
+        "stem": "train_00007",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00007.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00007.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica_1A.ttf",
+        "font_name": "Bosančica_1A",
+        "font_size": 58,
+        "left": 39,
+        "top": 31,
+        "blur_radius": 0.3783,
+        "ink": 20
+      },
+      {
+        "stem": "train_00008",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00008.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\train\\train_00008.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.otf",
+        "font_name": "Bosančica",
+        "font_size": 72,
+        "left": 301,
+        "top": 47,
+        "blur_radius": 0.2428,
+        "ink": 4
+      }
+    ],
+    "eval": [
+      {
+        "stem": "eval_00001",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\eval\\eval_00001.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\eval\\eval_00001.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\BoSanko2.ttf",
+        "font_name": "BoSanko2",
+        "font_size": 72,
+        "left": 118,
+        "top": 25,
+        "blur_radius": 0.4622,
+        "ink": 23
+      },
+      {
+        "stem": "eval_00002",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\eval\\eval_00002.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115125_multi-font-4\\eval\\eval_00002.xml",
+        "font_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.ttf",
+        "font_name": "Bosančica",
+        "font_size": 72,
+        "left": 356,
+        "top": 33,
+        "blur_radius": 0.4402,
+        "ink": 19
+      }
+    ]
+  }
+}

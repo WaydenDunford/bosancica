@@ -1,0 +1,35 @@
+{
+  "description": "Editable Latin-label inventory for Bosancica glyph analysis and future letter-level training.",
+  "notes": [
+    "Each item defines the Latin training label and the character(s) sent to the font renderer.",
+    "You can add more input_characters later when a letter has additional handwritten or font-specific forms."
+  ],
+  "letters": [
+    { "latin": "a", "input_characters": ["a"] },
+    { "latin": "b", "input_characters": ["b"] },
+    { "latin": "c", "input_characters": ["c"] },
+    { "latin": "d", "input_characters": ["d"] },
+    { "latin": "e", "input_characters": ["e"] },
+    { "latin": "f", "input_characters": ["f"] },
+    { "latin": "g", "input_characters": ["g"] },
+    { "latin": "h", "input_characters": ["h"] },
+    { "latin": "i", "input_characters": ["i"] },
+    { "latin": "j", "input_characters": ["j"] },
+    { "latin": "k", "input_characters": ["k"] },
+    { "latin": "l", "input_characters": ["l"] },
+    { "latin": "m", "input_characters": ["m"] },
+    { "latin": "n", "input_characters": ["n"] },
+    { "latin": "o", "input_characters": ["o"] },
+    { "latin": "p", "input_characters": ["p"] },
+    { "latin": "q", "input_characters": ["q"], "notes": "Some Bosancica fonts may not define this letter." },
+    { "latin": "r", "input_characters": ["r"] },
+    { "latin": "s", "input_characters": ["s"] },
+    { "latin": "t", "input_characters": ["t"] },
+    { "latin": "u", "input_characters": ["u"] },
+    { "latin": "v", "input_characters": ["v"] },
+    { "latin": "w", "input_characters": ["w"], "notes": "Some Bosancica fonts may not define this letter." },
+    { "latin": "x", "input_characters": ["x"], "notes": "Some Bosancica fonts may not define this letter." },
+    { "latin": "y", "input_characters": ["y"], "notes": "Some Bosancica fonts may not define this letter." },
+    { "latin": "z", "input_characters": ["z"] }
+  ]
+}

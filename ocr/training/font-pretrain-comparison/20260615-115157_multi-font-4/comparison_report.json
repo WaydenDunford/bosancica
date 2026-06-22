@@ -1,0 +1,141 @@
+{
+  "warning": "This comparison currently reuses the same real line-image pairs for training and evaluation. With only one annotated real sample in the repository, this is a pipeline check, not a valid generalization benchmark.",
+  "font_paths": [
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\BoSanko2.ttf",
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.ttf",
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica_1A.ttf",
+    "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\fonts\\Bosančica.otf"
+  ],
+  "font_count": 4,
+  "font_run_label": "multi-font-4",
+  "synthetic_dataset_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115157_multi-font-4",
+  "synthetic_metadata": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260615-115157_multi-font-4\\metadata.json",
+  "real_sample_count": 1,
+  "real_pairs": [
+    {
+      "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\backend\\storage\\app\\private\\generated\\rukopis1\\pages\\page_0001\\lines\\page_0001_0001.png",
+      "gt_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\ground-truth\\text\\rukopis1\\rukopis1_0001.gt.txt"
+    }
+  ],
+  "training": {
+    "scratch": {
+      "model_dir": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\scratch",
+      "model_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\scratch\\best_0.0000.safetensors",
+      "stdout": "Initializing new model.\n┌───┬─────────────────┬─────────┬────────┬───────┬───────┬──────────┬─────────┐\n│   │                 │         │        │       │       │          │     Out │\n│   │ Name            │ Type    │ Params │ Mode  │ FLOPs │ In sizes │   sizes │\n├───┼─────────────────┼─────────┼────────┼───────┼───────┼──────────┼─────────┤\n│ 0 │ val_cer         │ CharEr… │      0 │ train │     0 │        ? │       ? │\n│ 1 │ val_wer         │ WordEr… │      0 │ train │     0 │        ? │       ? │\n│ 2 │ net             │ TorchV… │  4.0 M │ train │ 1.6 B │  [[1, 1, │    [[1, │\n│   │                 │         │        │       │       │     120, │  11, 1, │\n│   │                 │         │        │       │       │    400], │    50], │\n│   │                 │         │        │       │       │     '?'] │    '?'] │\n│ 3 │ net.nn          │ MultiP… │  4.0 M │ train │ 1.6 B │  [[1, 1, │    [[1, │\n│   │                 │         │        │       │       │     120, │  11, 1, │\n│   │                 │         │        │       │       │    400], │    50], │\n│   │                 │         │        │       │       │     '?'] │    '?'] │\n│ 4 │ net._aux_layers │ Module… │      0 │ train │     0 │        ? │       ? │\n│ 5 │ net.criterion   │ CTCLoss │      0 │ train │     0 │        ? │       ? │\n└───┴─────────────────┴─────────┴────────┴───────┴───────┴──────────┴─────────┘\nTrainable params: 4.0 M                                                        \nNon-trainable params: 0                                                        \nTotal params: 4.0 M                                                            \nTotal estimated model params size (MB): 15                                     \nModules in train mode: 43                                                      \nModules in eval mode: 0                                                        \nTotal FLOPs: 1.6 B                                                             \nstage 0/0 ------------------ 1/1 0:00:01 • 0:00:00 0.00it/s train_loss_step:   \n                                                            121.243            \n                                                            val_accuracy: 0.000\n                                                            val_word_accuracy: \n                                                            0.000              \n                                                            train_loss_epoch:  \n                                                            121.243            \nConverting best model C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\scratch\\checkpoint_00-0.0000.ckpt (score: 0.0000) to weights file C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\scratch\\best_0.0000.safetensors\n",
+      "stderr": "GPU available: False, used: False\nTPU available: False, using: 0 TPU cores\n💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.\n`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..\n`Trainer.fit` stopped: `max_epochs=1` reached.\n"
+    },
+    "pretrain": {
+      "model_dir": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\pretrained",
+      "model_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\pretrained\\best_0.0667.safetensors",
+      "stdout": "Initializing new model.\n┌───┬─────────────────┬─────────┬────────┬───────┬───────┬──────────┬─────────┐\n│   │                 │         │        │       │       │          │     Out │\n│   │ Name            │ Type    │ Params │ Mode  │ FLOPs │ In sizes │   sizes │\n├───┼─────────────────┼─────────┼────────┼───────┼───────┼──────────┼─────────┤\n│ 0 │ val_cer         │ CharEr… │      0 │ train │     0 │        ? │       ? │\n│ 1 │ val_wer         │ WordEr… │      0 │ train │     0 │        ? │       ? │\n│ 2 │ net             │ TorchV… │  4.0 M │ train │ 1.6 B │  [[1, 1, │    [[1, │\n│   │                 │         │        │       │       │     120, │  11, 1, │\n│   │                 │         │        │       │       │    400], │    50], │\n│   │                 │         │        │       │       │     '?'] │    '?'] │\n│ 3 │ net.nn          │ MultiP… │  4.0 M │ train │ 1.6 B │  [[1, 1, │    [[1, │\n│   │                 │         │        │       │       │     120, │  11, 1, │\n│   │                 │         │        │       │       │    400], │    50], │\n│   │                 │         │        │       │       │     '?'] │    '?'] │\n│ 4 │ net._aux_layers │ Module… │      0 │ train │     0 │        ? │       ? │\n│ 5 │ net.criterion   │ CTCLoss │      0 │ train │     0 │        ? │       ? │\n└───┴─────────────────┴─────────┴────────┴───────┴───────┴──────────┴─────────┘\nTrainable params: 4.0 M                                                        \nNon-trainable params: 0                                                        \nTotal params: 4.0 M                                                            \nTotal estimated model params size (MB): 15                                     \nModules in train mode: 43                                                      \nModules in eval mode: 0                                                        \nTotal FLOPs: 1.6 B                                                             \nstage 0/0 ------------------ 4/4 0:00:06 • 0:00:00 0.63it/s train_loss_step:   \n                                                            47.162             \n                                                            val_accuracy: 0.067\n                                                            val_word_accuracy: \n                                                            0.000              \n                                                            train_loss_epoch:  \n                                                            102.537            \nConverting best model C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\pretrained\\checkpoint_00-0.0667.ckpt (score: 0.0667) to weights file C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\pretrained\\best_0.0667.safetensors\n",
+      "stderr": "GPU available: False, used: False\nTPU available: False, using: 0 TPU cores\n💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.\n`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..\n`Trainer.fit` stopped: `max_epochs=1` reached.\n"
+    },
+    "finetune": {
+      "model_dir": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\finetuned",
+      "model_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\finetuned\\best_0.1333.safetensors",
+      "stdout": "Loading from checkpoint C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\pretrained\\best_0.0667.safetensors.\n[06/15/26 11:53:20] WARNING  Neural network has been trained on     vgsl.py:499\n                             mode L images, training set contains              \n                             mode 1 data. Consider binarizing your             \n                             data.                                             \n┌───┬─────────────────┬─────────┬────────┬───────┬───────┬──────────┬─────────┐\n│   │                 │         │        │       │       │          │     Out │\n│   │ Name            │ Type    │ Params │ Mode  │ FLOPs │ In sizes │   sizes │\n├───┼─────────────────┼─────────┼────────┼───────┼───────┼──────────┼─────────┤\n│ 0 │ net             │ TorchV… │  4.0 M │ train │ 1.6 B │  [[1, 1, │    [[1, │\n│   │                 │         │        │       │       │     120, │  11, 1, │\n│   │                 │         │        │       │       │    400], │    50], │\n│   │                 │         │        │       │       │     '?'] │    '?'] │\n│ 1 │ net.nn          │ MultiP… │  4.0 M │ train │ 1.6 B │  [[1, 1, │    [[1, │\n│   │                 │         │        │       │       │     120, │  11, 1, │\n│   │                 │         │        │       │       │    400], │    50], │\n│   │                 │         │        │       │       │     '?'] │    '?'] │\n│ 2 │ net._aux_layers │ Module… │      0 │ train │     0 │        ? │       ? │\n│ 3 │ net.criterion   │ CTCLoss │      0 │ train │     0 │        ? │       ? │\n│ 4 │ val_cer         │ CharEr… │      0 │ train │     0 │        ? │       ? │\n│ 5 │ val_wer         │ WordEr… │      0 │ train │     0 │        ? │       ? │\n└───┴─────────────────┴─────────┴────────┴───────┴───────┴──────────┴─────────┘\nTrainable params: 4.0 M                                                        \nNon-trainable params: 0                                                        \nTotal params: 4.0 M                                                            \nTotal estimated model params size (MB): 15                                     \nModules in train mode: 43                                                      \nModules in eval mode: 0                                                        \nTotal FLOPs: 1.6 B                                                             \nstage 0/0 ------------------ 1/1 0:00:01 • 0:00:00 0.00it/s train_loss_step:   \n                                                            44.674             \n                                                            val_accuracy: 0.133\n                                                            val_word_accuracy: \n                                                            0.000              \n                                                            train_loss_epoch:  \n                                                            44.674             \nConverting best model C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\finetuned\\checkpoint_00-0.1333.ckpt (score: 0.1333) to weights file C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\finetuned\\best_0.1333.safetensors\n",
+      "stderr": "GPU available: False, used: False\nTPU available: False, using: 0 TPU cores\n💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.\n`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..\n`Trainer.fit` stopped: `max_epochs=1` reached.\n"
+    }
+  },
+  "evaluation": {
+    "scratch": {
+      "name": "scratch",
+      "model_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\scratch\\best_0.0000.safetensors",
+      "prediction_dir": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\predictions\\scratch",
+      "per_sample": [
+        {
+          "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.png",
+          "gt_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.gt.txt",
+          "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.xml",
+          "ground_truth_text": "u ime boga amen",
+          "predicted_text": "",
+          "prediction_file": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\predictions\\scratch\\scratch_0001.txt",
+          "metrics": {
+            "char_distance": 15,
+            "word_distance": 4,
+            "char_count": 15,
+            "word_count": 4,
+            "cer": 1.0,
+            "wer": 1.0
+          }
+        }
+      ],
+      "aggregate": {
+        "char_distance": 15,
+        "word_distance": 4,
+        "char_count": 15,
+        "word_count": 4,
+        "cer": 1.0,
+        "wer": 1.0
+      },
+      "ketos_test_stdout": "Loading from C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\scratch\\best_0.0000.safetensors.\nTesting ------------------ 1/1 0:00:00 • 0:00:00 0.00it/s  early_stopping: 0/10\n                                                           -inf                \n=== report  ===\n\n15\tCharacters\n15\tErrors\n0.00%\tCharacter Accuracy\n0.00%\tCharacter Accuracy (Case-insensitive)\n0.00%\tWord Accuracy\n\n15\tInsertions\n0\tDeletions\n0\tSubstitutions\n\nCount\tMissed\t%Right\n12\t12\t0.00%\tLatin\n3\t3\t0.00%\tCommon\n\nErrors\tCorrect-Generated\n3\t{ SPACE } - {  }\n2\t{ m } - {  }\n2\t{ e } - {  }\n2\t{ a } - {  }\n1\t{ u } - {  }\n1\t{ i } - {  }\n1\t{ b } - {  }\n1\t{ o } - {  }\n1\t{ g } - {  }\n1\t{ n } - {  }\n\n",
+      "ketos_test_stderr": "GPU available: False, used: False\nTPU available: False, using: 0 TPU cores\n💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.\n💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.\n"
+    },
+    "pretrained_only": {
+      "name": "pretrained",
+      "model_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\pretrained\\best_0.0667.safetensors",
+      "prediction_dir": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\predictions\\pretrained",
+      "per_sample": [
+        {
+          "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.png",
+          "gt_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.gt.txt",
+          "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.xml",
+          "ground_truth_text": "u ime boga amen",
+          "predicted_text": "",
+          "prediction_file": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\predictions\\pretrained\\pretrained_0001.txt",
+          "metrics": {
+            "char_distance": 15,
+            "word_distance": 4,
+            "char_count": 15,
+            "word_count": 4,
+            "cer": 1.0,
+            "wer": 1.0
+          }
+        }
+      ],
+      "aggregate": {
+        "char_distance": 15,
+        "word_distance": 4,
+        "char_count": 15,
+        "word_count": 4,
+        "cer": 1.0,
+        "wer": 1.0
+      },
+      "ketos_test_stdout": "Loading from C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\pretrained\\best_0.0667.safetensors.\nTesting ------------------ 1/1 0:00:00 • 0:00:00 0.00it/s  early_stopping: 0/10\n                                                           -inf                \n=== report  ===\n\n15\tCharacters\n14\tErrors\n6.67%\tCharacter Accuracy\n6.67%\tCharacter Accuracy (Case-insensitive)\n0.00%\tWord Accuracy\n\n14\tInsertions\n0\tDeletions\n0\tSubstitutions\n\nCount\tMissed\t%Right\n3\t2\t33.33%\tCommon\n12\t12\t0.00%\tLatin\n\nErrors\tCorrect-Generated\n2\t{ m } - {  }\n2\t{ e } - {  }\n2\t{ SPACE } - {  }\n2\t{ a } - {  }\n1\t{ u } - {  }\n1\t{ i } - {  }\n1\t{ b } - {  }\n1\t{ o } - {  }\n1\t{ g } - {  }\n1\t{ n } - {  }\n\n",
+      "ketos_test_stderr": "GPU available: False, used: False\nTPU available: False, using: 0 TPU cores\n💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.\n💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.\n"
+    },
+    "pretrained_finetuned": {
+      "name": "finetuned",
+      "model_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\finetuned\\best_0.1333.safetensors",
+      "prediction_dir": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\predictions\\finetuned",
+      "per_sample": [
+        {
+          "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.png",
+          "gt_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.gt.txt",
+          "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\real\\eval\\real_eval_0001.xml",
+          "ground_truth_text": "u ime boga amen",
+          "predicted_text": "ue",
+          "prediction_file": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\predictions\\finetuned\\finetuned_0001.txt",
+          "metrics": {
+            "char_distance": 13,
+            "word_distance": 4,
+            "char_count": 15,
+            "word_count": 4,
+            "cer": 0.8666666666666667,
+            "wer": 1.0
+          }
+        }
+      ],
+      "aggregate": {
+        "char_distance": 13,
+        "word_distance": 4,
+        "char_count": 15,
+        "word_count": 4,
+        "cer": 0.8666666666666667,
+        "wer": 1.0
+      },
+      "ketos_test_stdout": "Loading from C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\training\\font-pretrain-comparison\\20260615-115157_multi-font-4\\models\\finetuned\\best_0.1333.safetensors.\nTesting ------------------ 1/1 0:00:00 • 0:00:00 0.00it/s  early_stopping: 0/10\n                                                           -inf                \n=== report  ===\n\n15\tCharacters\n13\tErrors\n13.33%\tCharacter Accuracy\n13.33%\tCharacter Accuracy (Case-insensitive)\n0.00%\tWord Accuracy\n\n13\tInsertions\n0\tDeletions\n0\tSubstitutions\n\nCount\tMissed\t%Right\n12\t10\t16.67%\tLatin\n3\t3\t0.00%\tCommon\n\nErrors\tCorrect-Generated\n3\t{ SPACE } - {  }\n2\t{ m } - {  }\n2\t{ a } - {  }\n1\t{ i } - {  }\n1\t{ b } - {  }\n1\t{ o } - {  }\n1\t{ g } - {  }\n1\t{ e } - {  }\n1\t{ n } - {  }\n\n",
+      "ketos_test_stderr": "GPU available: False, used: False\nTPU available: False, using: 0 TPU cores\n💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.\n💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.\n"
+    }
+  }
+}

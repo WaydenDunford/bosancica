@@ -1,0 +1,143 @@
+﻿{
+  "font_path": "C:\\Windows\\Fonts\\OLDENGL.TTF",
+  "gt_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\ground-truth\\text",
+  "corpus_file": null,
+  "corpus_line_count": 1,
+  "train_samples": 8,
+  "eval_samples": 2,
+  "seed": 42,
+  "config": {
+    "font_path": "C:\\Windows\\Fonts\\OLDENGL.TTF",
+    "output_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font",
+    "gt_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\ground-truth\\text",
+    "corpus_file": null,
+    "train_samples": 8,
+    "eval_samples": 2,
+    "min_font_size": 44,
+    "max_font_size": 72,
+    "width": 768,
+    "height": 128,
+    "padding_x": 32,
+    "padding_y": 24,
+    "blur_max": 0.65,
+    "noise_pixels": 180,
+    "seed": 42,
+    "clean": false
+  },
+  "splits": {
+    "train": [
+      {
+        "stem": "train_00001",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00001.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00001.xml",
+        "font_size": 72,
+        "left": 60,
+        "top": 24,
+        "blur_radius": 0.1788,
+        "ink": 47
+      },
+      {
+        "stem": "train_00002",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00002.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00002.xml",
+        "font_size": 72,
+        "left": 94,
+        "top": 39,
+        "blur_radius": 0.5523,
+        "ink": 39
+      },
+      {
+        "stem": "train_00003",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00003.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00003.xml",
+        "font_size": 72,
+        "left": 51,
+        "top": 39,
+        "blur_radius": 0.2201,
+        "ink": 16
+      },
+      {
+        "stem": "train_00004",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00004.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00004.xml",
+        "font_size": 72,
+        "left": 173,
+        "top": 25,
+        "blur_radius": 0.5909,
+        "ink": 28
+      },
+      {
+        "stem": "train_00005",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00005.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00005.xml",
+        "font_size": 72,
+        "left": 125,
+        "top": 36,
+        "blur_radius": 0.0294,
+        "ink": 23
+      },
+      {
+        "stem": "train_00006",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00006.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00006.xml",
+        "font_size": 72,
+        "left": 216,
+        "top": 41,
+        "blur_radius": 0.1196,
+        "ink": 31
+      },
+      {
+        "stem": "train_00007",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00007.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00007.xml",
+        "font_size": 72,
+        "left": 180,
+        "top": 24,
+        "blur_radius": 0.0605,
+        "ink": 46
+      },
+      {
+        "stem": "train_00008",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00008.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\train\\train_00008.xml",
+        "font_size": 72,
+        "left": 212,
+        "top": 36,
+        "blur_radius": 0.0657,
+        "ink": 37
+      }
+    ],
+    "eval": [
+      {
+        "stem": "eval_00001",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\eval\\eval_00001.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\eval\\eval_00001.xml",
+        "font_size": 72,
+        "left": 97,
+        "top": 41,
+        "blur_radius": 0.0316,
+        "ink": 39
+      },
+      {
+        "stem": "eval_00002",
+        "text": "u ime boga amen",
+        "image_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\eval\\eval_00002.png",
+        "xml_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\synthetic-font\\20260614-194457_OLDENGL\\eval\\eval_00002.xml",
+        "font_size": 72,
+        "left": 255,
+        "top": 41,
+        "blur_radius": 0.0801,
+        "ink": 9
+      }
+    ]
+  }
+}

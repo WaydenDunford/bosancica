@@ -1,0 +1,21 @@
+{
+  "script": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\scripts\\analyze_bosancica_fonts.py",
+  "generated_at": "2026-06-15T11:51:38.815714",
+  "inventory_path": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\config\\bosancica_letter_inventory.json",
+  "output_root": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\glyph-analysis\\20260615-115136_multi-font-4",
+  "fonts_analyzed": 4,
+  "letters_requested": 26,
+  "glyph_variants_generated": 96,
+  "methods": [
+    "fontTools cmap inspection for font coverage and metadata",
+    "Pillow rendering and cropping for glyph image extraction",
+    "size-normalized 64x64 grayscale glyph export for ML-friendly inputs",
+    "scikit-image connected-component, topology, centroid, Hu moments, and projection features"
+  ],
+  "artifacts": {
+    "letters_dir": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\glyph-analysis\\20260615-115136_multi-font-4\\letters",
+    "manifest": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\glyph-analysis\\20260615-115136_multi-font-4\\glyph_manifest.jsonl",
+    "font_inventory": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\glyph-analysis\\20260615-115136_multi-font-4\\reports\\font_inventory.json",
+    "letter_summary": "C:\\xampp\\htdocs\\bosancica-ocr\\ocr\\datasets\\glyph-analysis\\20260615-115136_multi-font-4\\reports\\letter_summary.json"
+  }
+}

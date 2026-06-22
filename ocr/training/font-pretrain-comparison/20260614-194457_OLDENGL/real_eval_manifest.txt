@@ -1,0 +1,2 @@
+﻿C:\xampp\htdocs\bosancica-ocr\ocr\training\font-pretrain-comparison\20260614-194457_OLDENGL\real\eval\real_eval_0001.xml
+

@@ -1,0 +1,3 @@
+﻿C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194448_OLDENGL\eval\eval_00001.xml
+C:\xampp\htdocs\bosancica-ocr\ocr\datasets\synthetic-font\20260614-194448_OLDENGL\eval\eval_00002.xml
+

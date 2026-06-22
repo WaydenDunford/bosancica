@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=EB+Garamond:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  color: #2f261d;
+  background: #f0e2c4;
+  font-family: "Outfit", sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(224, 198, 151, 0.38), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(169, 120, 63, 0.22), transparent 30%),
+    linear-gradient(180deg, #f4e7ca 0%, #ead8b6 100%);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button:not(:disabled),
+select:not(:disabled),
+input[type="range"]:not(:disabled),
+[role="button"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+
+.font-display {
+  font-family: "Cinzel", serif;
+}
+
+.font-historic {
+  font-family: "EB Garamond", serif;
+}
+
+.font-mono-soft {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.parchment-bg {
+  background:
+    radial-gradient(circle at 10% 20%, rgba(240, 226, 196, 0.55) 0%, transparent 32%),
+    radial-gradient(circle at 82% 18%, rgba(214, 183, 137, 0.3) 0%, transparent 28%),
+    radial-gradient(circle at 40% 80%, rgba(179, 128, 61, 0.18) 0%, transparent 24%),
+    linear-gradient(180deg, #f4e7ca 0%, #ead8b6 100%);
+}
+
+.parchment-sheet {
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.75), transparent 28%),
+    radial-gradient(circle at 80% 22%, rgba(221, 194, 150, 0.45), transparent 24%),
+    linear-gradient(180deg, rgba(252, 246, 232, 0.98), rgba(245, 232, 205, 0.98));
+}
+
+::selection {
+  background: rgba(162, 111, 50, 0.22);
+}
+
+@media (min-width: 1024px) {
+  body,
+  #root {
+    height: 100vh;
+    overflow: hidden;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(239, 226, 196, 0.9);
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(130, 94, 52, 0.55);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(109, 75, 38, 0.75);
+}

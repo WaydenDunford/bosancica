@@ -1,0 +1,1 @@
+C:\xampp\htdocs\bosancica-ocr\ocr\training\single-line-smoke-test\20260614-192511\dataset\eval\sample_eval.xml

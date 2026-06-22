@@ -1,0 +1,146 @@
+Bosancica OCR Project Analysis Report
+Generated: 2026-06-13
+
+1. Current Project Structure
+
+backend/
+  Empty placeholder. No API, storage, or processing code exists here yet.
+
+frontend/
+  Empty placeholder. No UI or client code exists here yet.
+
+ocr/
+  .venv/
+    Local Python virtual environment. Contains Kraken and its dependencies.
+  data/
+    raw/
+      One sample manuscript page image: rukopis1.jpg
+    lines/
+      Cropped line images generated from the Bosancica sample page.
+    ground-truth/
+      source-images/
+        One Latin-script transcription page image: rukopis1_lat.png
+      source-lines/
+        Segmented line crops generated from the Latin transcription source image.
+      text/
+        Empty .gt.txt files intended for Kraken ground-truth transcription.
+  models/
+    Present but empty. No trained OCR model is stored here.
+  output/
+    rukopis1/
+      Generated binarized image, segmentation JSON, and overlay for the Bosancica sample page.
+    ground-truth/
+      Generated binarized image, segmentation JSON, and overlay for the Latin transcription source image.
+  scripts/
+    binarize_segment_all.py
+      Binarizes images from ocr/data/raw, segments them with Kraken, draws overlays, and crops line images.
+    prepare_gt_source.py
+      Segments Latin transcription source images and prepares empty .gt.txt files.
+    draw_segments.py
+      One-off hard-coded overlay helper for a specific file path.
+    test.py
+      Empty file.
+  requirements.txt
+    Python dependency list for the OCR environment.
+
+2. What The Codebase Currently Does
+
+- The working codebase is entirely script-driven.
+- The only implemented pipeline step is page binarization, line segmentation, and line cropping.
+- There is no OCR recognition script, no training script, no inference script, no transliteration module, and no alignment module.
+- The project currently behaves like an OCR data-preparation sandbox rather than a full OCR system.
+
+3. Unused Files And Obsolete Code
+
+- ocr/scripts/test.py
+  Empty and unused.
+- ocr/scripts/draw_segments.py
+  Obsolete. Its overlay logic is already embedded in the active scripts and it uses hard-coded sample paths.
+- backend/
+  Empty placeholder at the moment.
+- frontend/
+  Empty placeholder at the moment.
+- ocr/models/
+  Empty placeholder at the moment.
+
+4. Architectural Issues
+
+- Source code, sample inputs, derived outputs, training assets, and a full virtual environment are all mixed under ocr/.
+- Uploaded or source manuscript files currently live under ocr/data/raw, which conflicts with the intended separation between backend-managed storage and OCR code.
+- Runtime OCR outputs currently live under ocr/output and ocr/data/lines instead of backend-managed generated storage.
+- The scripts are not parameterized for multiple documents or a backend handoff. They assume local directory conventions and sample names.
+- binarize_segment_all.py executes its main workflow at import time instead of through a guarded main() entry point.
+- The active scripts duplicate path handling, subprocess execution, overlay generation, and segmentation logic.
+- There is no stable document/page abstraction. The current naming is tied to a single sample name: rukopis1.
+- There is no package structure or shared utility module for common OCR helpers.
+- There is no setup or runtime documentation besides reading the scripts directly.
+
+5. Blockers For Future OCR Training Or Inference
+
+- No trained Kraken recognition model exists in ocr/models.
+- No recognition or inference pipeline exists.
+- No training pipeline exists.
+- No validation or evaluation code exists for CER, WER, segmentation quality, or transliteration quality.
+- Ground-truth text files exist, but all current .gt.txt files are empty, so model training cannot start yet.
+- The Bosancica sample line crops have filtered-out segment numbers (for example 0002, 0022, and 0033 are missing), which will complicate later alignment if line identity is inferred only from filenames.
+- The current segmentation output includes marginal noise fragments and short header/footer detections, so segmentation QA rules will need to become more explicit before scaling up.
+- The scripts call kraken directly, but kraken is not available on the active PATH in this workspace. It only exists inside ocr/.venv/Scripts/kraken.exe.
+- The active shell Python is 3.13.7, while the bundled OCR virtual environment was created with Python 3.10.11. That mismatch makes ad hoc execution brittle unless the venv interpreter or local Kraken executable is referenced explicitly.
+- No PDF extraction utility exists, so ingesting 300-page PDFs is not automated yet.
+
+6. Repository Hygiene Risks
+
+- The local virtual environment is stored inside the project tree and is approximately 1,065 MB.
+- Generated artifacts are stored next to source material, which will make future version control and deployment noisy.
+- There is no current mechanism to separate reproducible source assets from disposable derived outputs.
+
+7. Restructuring Assessment
+
+Restructuring is necessary.
+
+Reasoning:
+- The current layout does not separate backend-managed manuscript storage from OCR code.
+- The current layout does not distinguish training datasets from runtime-generated OCR outputs.
+- The current layout will become unmanageable once multi-page PDFs, multiple manuscripts, and model versions are introduced.
+
+8. Recommended Target Structure
+
+backend/
+  api/
+  uploads/
+  manuscripts/
+  extracted_pages/
+  generated/
+
+ocr/
+  models/
+  training/
+  inference/
+  segmentation/
+  transliteration/
+  scripts/
+  datasets/
+
+Recommended mapping from current assets:
+- ocr/data/raw/* -> backend/manuscripts/{document}/pages/*
+- ocr/data/lines/* and ocr/output/rukopis1/* -> backend/generated/{document}/pages/{page}/...
+- ocr/data/ground-truth/* -> ocr/datasets/ground-truth/*
+- ocr/output/ground-truth/* -> ocr/datasets/ground-truth/generated/*
+
+9. Planned Safe Changes
+
+- Create the missing backend storage directories.
+- Create the missing OCR architecture directories.
+- Move manuscript sample inputs out of ocr/ and into backend/manuscripts.
+- Move runtime segmentation outputs into backend/generated.
+- Move ground-truth assets into ocr/datasets.
+- Replace hard-coded scripts with path-aware versions that target the new structure.
+- Remove clearly obsolete files only where functionality is duplicated or empty.
+- Add a PDF extraction utility and project pipeline documentation.
+
+10. Changes Explicitly Not Planned
+
+- No speculative backend web framework code.
+- No speculative frontend UI code.
+- No fake model files or dummy training checkpoints.
+- No transliteration engine implementation before real mappings and corpus data exist.

@@ -1,0 +1,207 @@
+# Project Goal
+
+Convert handwritten Bosancica manuscript images into accurate Latin-script text.
+
+
+# Full Processing Pipeline
+
+1. Upload PDF or images
+- Backend receives PDFs or page images in backend/storage/app/private/uploads or backend/storage/app/private/manuscripts.
+- PDFs are treated as ingestion sources, not as OCR-ready line images.
+
+2. Extract manuscript pages
+- If the source is a PDF, extract or render each page to backend/storage/app/private/manuscripts/{document_name}/pages/page_0001.png.
+- Prefer direct embedded-image extraction when the PDF stores scanned page images directly.
+- Fall back to page rendering when embedded images are unavailable or incomplete.
+
+3. Image preprocessing
+- Normalize page orientation if needed.
+- Binarize with Kraken or a comparable preprocessing step.
+- Preserve original images separately from processed derivatives.
+
+4. Page segmentation
+- Detect page-level writing regions, margins, headers, and marginal notes if present.
+- Keep region metadata so later alignment can distinguish main text from noise.
+
+5. Line segmentation
+- Segment each page into line candidates.
+- Save line crops and segmentation metadata for QA and downstream OCR.
+- Track filtered or rejected line detections explicitly.
+
+6. Kraken recognition
+- Run a Bosancica recognition model on segmented lines.
+- Store per-line text plus confidence metadata when available.
+
+7. Post-processing
+- Normalize whitespace.
+- Preserve original OCR output before any transliteration or normalization.
+- Mark low-confidence or uncertain characters instead of silently replacing them.
+
+8. Alignment with Latin transcription
+- If an existing Latin transcription exists, align OCR lines to transcription lines.
+- Allow one-to-one, one-to-many, and many-to-one line mappings.
+
+9. Transliteration
+- Convert Bosancica OCR output into Latin script.
+- Apply character rules first, then word-level and context-aware correction.
+
+10. Export results
+- Export page-level text, line-level text, alignment metadata, transliterated text, and evaluation metrics.
+- Keep machine-readable JSON alongside human-readable TXT or CSV exports.
+
+
+# OCR Training Pipeline
+
+Dataset preparation
+- Store manuscript inputs under backend/storage/app/private/manuscripts and training assets under ocr/datasets.
+- Keep raw manuscript pages, segmented line crops, and ground-truth text as separate layers.
+- Build train, validation, and test splits by manuscript, not by random line shuffling, to avoid leakage.
+
+Ground truth creation
+- Segment transcription source images into line images.
+- Create a matching .gt.txt file for every accepted line image.
+- Fill ground-truth text manually and review difficult abbreviations or damaged glyphs with explicit conventions.
+- Reject low-quality or wrongly segmented lines instead of forcing them into training.
+
+Kraken training
+- Start from a baseline HTR model only if script and writing style are reasonably related; otherwise train from scratch.
+- Train on line images paired with verified Bosancica transcriptions.
+- Record training parameters, source dataset version, and output model name for every run.
+
+Validation
+- Evaluate on held-out manuscripts.
+- Measure CER and WER on raw OCR output first.
+- Measure transliteration and alignment quality separately so errors are not hidden inside one score.
+- Review the worst pages manually after each training round.
+
+Model versioning
+- Store trained models under ocr/models with semantic names such as bosancica_htr_v001.mlmodel.
+- For each model version, record:
+- training data version
+- preprocessing settings
+- segmentation settings
+- Kraken version
+- training date
+- evaluation metrics
+
+
+# Transliteration Strategy
+
+Character mapping
+- Maintain a reversible Bosancica-to-Latin character table.
+- Separate unambiguous mappings from context-dependent mappings.
+- Keep uncertain mappings marked with placeholder symbols instead of guessing silently.
+
+Word-level alignment
+- After OCR, align Bosancica token sequences with Latin-script token candidates.
+- Use normalized token comparison so spelling variation, diacritics, and historical orthography do not dominate the score.
+
+Sentence alignment
+- Align longer passages by line order first, then refine inside each aligned span with token-level matching.
+- Permit insertion and deletion penalties that reflect omitted abbreviations and line-break variation.
+
+Handling abbreviations
+- Represent known scribal abbreviations as expandable forms with traceable metadata.
+- Keep both the diplomatic reading and the expanded reading when possible.
+
+Handling uncertain symbols
+- Mark unreadable, damaged, or ambiguous symbols explicitly, for example with ? or a bracketed placeholder.
+- Keep uncertainty metadata at character and token level so later manual correction remains possible.
+
+
+# Alignment Strategy
+
+Word-count matching
+- Useful as a fast first-pass filter.
+- Not reliable on its own because medieval texts often vary in spacing, abbreviations, and line wrapping.
+
+Fuzzy matching
+- Useful for approximate token comparison after normalization.
+- Best used after lowercasing, punctuation cleanup, abbreviation expansion hints, and script-specific normalization.
+
+Dynamic programming alignment
+- Best general method for line and token alignment.
+- Supports insertions, deletions, merges, and splits.
+- Can score line pairs with fuzzy token similarity instead of exact equality.
+
+Levenshtein distance
+- Good as a local cost function inside the alignment process.
+- Best applied on normalized tokens or short spans, not as the only page-level strategy.
+
+Sequence alignment
+- Strong option for medieval text because it naturally handles drift, omissions, and merged words.
+- Needleman-Wunsch style global alignment works well for mostly complete transcriptions.
+- Local alignment can help when only partial transcription is available.
+
+Recommended approach
+- Use a hybrid pipeline:
+- normalize OCR and Latin transcription
+- build token similarity scores with weighted Levenshtein distance
+- run dynamic programming sequence alignment at line level
+- refine aligned line pairs at token level
+- allow one-to-many and many-to-one line mappings
+- use anchor tokens such as names, formulaic phrases, dates, and repeated function words to stabilize difficult pages
+
+This hybrid dynamic-programming approach is the best fit for medieval Bosancica texts because it is tolerant of spelling variation, abbreviation expansion, uncertain OCR, and inconsistent line wrapping.
+
+
+# PDF Extraction Notes
+
+Recommended libraries
+- PyMuPDF (fitz): best primary option for page iteration, embedded-image extraction, and fast rendering.
+- pdf2image: good rendering fallback, especially when a page cannot be rasterized cleanly through the primary path.
+- Pillow: useful for format normalization, image inspection, and PNG export.
+
+Recommended extraction policy for large PDFs
+- For PDFs that embed page scans directly, extract the original image bytes whenever a single image covers most of the page.
+- Otherwise render the whole page at 300 DPI or higher.
+- Process pages sequentially and write deterministic names such as page_0001.png.
+- Preserve the original PDF in backend/storage/app/private/books/{document_name}/source.pdf and keep extracted page images in backend/storage/app/private/manuscripts/{document_name}/pages.
+
+
+# Success Metrics
+
+## Segmentation
+
+Line segmentation accuracy
+- Target: >= 96 percent correctly segmented text lines on evaluation pages.
+
+Missed lines
+- Target: <= 2 percent of true manuscript lines missed.
+
+False line detections
+- Target: <= 3 percent extra non-line detections after filtering.
+
+## OCR
+
+Character Error Rate (CER)
+- Target: <= 8 percent on held-out manuscript pages.
+
+Word Error Rate (WER)
+- Target: <= 20 percent on held-out manuscript pages.
+
+## Transliteration
+
+Character accuracy
+- Target: >= 97 percent on transliterated output when compared to reviewed reference text.
+
+Word accuracy
+- Target: >= 92 percent.
+
+Sentence accuracy
+- Target: >= 80 percent exact sentence-level agreement.
+
+## Alignment
+
+Percentage of correctly aligned lines
+- Target: >= 95 percent of lines aligned to the correct transcription partner.
+
+
+# Current Practical Milestone Order
+
+1. Stabilize page extraction and segmentation on multi-page manuscripts.
+2. Fill Bosancica ground-truth text files with verified transcriptions.
+3. Train the first Kraken line-recognition model.
+4. Add evaluation scripts for segmentation, CER, and WER.
+5. Add hybrid dynamic-programming alignment against Latin transcriptions.
+6. Add transliteration rules and uncertainty handling.
